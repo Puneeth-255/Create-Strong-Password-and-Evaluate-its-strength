@@ -1,0 +1,72 @@
+Test Your Password 5	Minimum Requirements
+Password:	
+puneeth
+Minimum 8 characters in length
+Contains 3/4 of the following items:
+- Uppercase Letters
+- Lowercase Letters
+- Numbers
+- Symbols
+Hide:	
+Score:	
+7% 
+Complexity:	
+Very Weak
+Additions	Type	Rate	Count	Bonus  score
+ 
+Number of Characters	Flat	+(n*4)		+28
+7
+ 
+Uppercase Letters	Cond/Incr	+((len-n)*2)	0
+0
+
+ 
+Lowercase Letters	Cond/Incr	+((len-n)*2)	0
+7
+
+ 
+Numbers	Cond	+(n*4)		0
+0
+ 
+Symbols	Flat	+(n*6)		0
+0
+
+ 
+Middle Numbers or Symbols	Flat	+(n*2)	0
+0
+
+Requirements	Flat	+(n*2)		0
+1
+
+Deductions :
+ 
+Letters Only	Flat	-n		-7
+7
+ 
+Numbers Only	Flat	-n		0
+0
+ 
+Repeat Characters (Case Insensitive)	Comp	-2	
+2
+ 
+Consecutive Uppercase Letters	Flat	-(n*2)	0
+0
+ 
+Consecutive Lowercase Letters	Flat	-(n*2)	-12
+6
+ 
+Consecutive Numbers	Flat	-(n*2)		0
+0
+
+ 
+Sequential Letters (3+)	Flat	-(n*3)		0
+0
+
+ 
+Sequential Numbers (3+)	Flat	-(n*3)		0
+0
+
+ 
+Sequential Symbols (3+)	Flat	-(n*3)	 	0
+0
+

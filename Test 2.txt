@@ -1,0 +1,63 @@
+Test Your Password 2	Minimum Requirements
+Password:	
+•••••••••••
+Minimum 8 characters in length
+Contains 3/4 of the following items:
+- Uppercase Letters
+- Lowercase Letters
+- Numbers
+- Symbols
+Hide:	
+Score:	63% 
+Complexity:	Strong
+Additions	Type	Rate	Count	Bonus score
+ 
+Number of Characters	Flat	+(n*4)	+44
+11
+ 
+Uppercase Letters	Cond/Incr +((len-n)*2)	0
+0
+ 
+Lowercase Letters	Cond/Incr +((len-n)*2)	+8
+7
+ 
+Numbers	Cond	+(n*4)	+12
+3
+ 
+Symbols	Flat	+(n*6)	+6
+1
+ 
+Middle Numbers or Symbols  Flat	 +(n*2)	 +6
+3
+ 
+Requirements	Flat	+(n*2)	+8
+4
+
+Deductions
+ 
+Letters Only	Flat	-n 	0	
+0
+ 
+Numbers Only	Flat	-n	0
+0
+ 
+Repeat Characters (Case Insensitive)	Comp	-2	
+2
+ 
+Consecutive Uppercase Letters	Flat	-(n*2)	 0
+0
+ 
+Consecutive Lowercase Letters	Flat	-(n*2)	 -12
+6
+ 
+Consecutive Numbers	Flat	-(n*2)	 -4
+2
+ 
+Sequential Letters (3+)	Flat	-(n*3)	 0 
+0
+ 
+Sequential Numbers (3+)	Flat	-(n*3)	-3
+1
+ 
+Sequential Symbols (3+)	Flat	-(n*3)	0
+0
